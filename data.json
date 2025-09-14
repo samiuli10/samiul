@@ -1,0 +1,55 @@
+{
+  "projectName": "samiul-portfolio",
+  "author": "Samiul Islam",
+  "role": "Web Developer & Digital Marketer",
+  "experience": "1 year in HTML, CSS, JavaScript, PHP",
+  "skills": ["HTML", "CSS", "JavaScript", "PHP", "Responsive Design", "SEO"],
+  "sections": [
+    {
+      "name": "Hero",
+      "content": "Hi! I'm Samiul Islam, a passionate Web Developer & Digital Marketer."
+    },
+    {
+      "name": "About",
+      "content": "I have been building websites for 1 year and specialize in HTML, CSS, JS, PHP, and responsive, modern designs."
+    },
+    {
+      "name": "Skills",
+      "content": ["HTML", "CSS", "JavaScript", "PHP", "SEO", "Responsive Design"]
+    },
+    {
+      "name": "Projects",
+      "content": [
+        {
+          "title": "Portfolio Website",
+          "description": "My personal portfolio built with modern HTML, CSS, JS."
+        },
+        {
+          "title": "E-commerce Site",
+          "description": "A full-featured online store with trade-in & repair services."
+        }
+      ]
+    },
+    {
+      "name": "Contact",
+      "content": {
+        "email": "youremail@example.com",
+        "linkedin": "https://linkedin.com/in/samiulislam",
+        "github": "https://github.com/samiulislam"
+      }
+    }
+  ],
+  "theme": {
+    "colors": {
+      "primary": "#4a90e2",
+      "secondary": "#f5f7fa",
+      "text": "#333"
+    },
+    "fonts": {
+      "heading": "Poppins, sans-serif",
+      "body": "Roboto, sans-serif"
+    },
+    "animations": true,
+    "darkMode": true
+  }
+}
