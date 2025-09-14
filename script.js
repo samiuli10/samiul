@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const contact = data.sections.find(s => s.name === 'Contact').content;
         contactInfo.innerHTML = `
             <a href="mailto:${contact.email}">Email</a>
-            <a href="${contact.linkedin}" target="_blank">LinkedIn</a>
+            <a href="${contact.facebook}" target="_blank">Facebook</a>
             <a href="${contact.github}" target="_blank">GitHub</a>
         `;
     }
